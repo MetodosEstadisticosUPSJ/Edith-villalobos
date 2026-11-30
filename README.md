@@ -1,2 +1,0 @@
-# Edith-villalobos
-sistematizaciónMétodosEstadísticos
